@@ -10,5 +10,5 @@ The main question being answered here: When grid operators (Southern Company) re
 
 **Note on November 26 Failed Run: 
 EIA's API went down on this day and the script is designed to keep trying, waiting of 1, 2, 4, 8, & 16 seconds in between (total of 5 attempts).
-Luckily the code has a 2 day buffer (OVERLAP_DAYS = 2) so the next run pulled the missing data.
+Luckily the code has a 2 day buffer (OVERLAP_DAYS = 2) so the next run pulled the missing data with it.
 
