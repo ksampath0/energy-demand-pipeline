@@ -8,7 +8,7 @@ day-ahead electricity demand and determines when it is inaccurate
 
 The main question being answered here: When grid operators (Southern Company) release their daily day-ahead demand forecast, how accurate are they, and if there are inaccuracies, can they be predicted? 
 
-**Note on November 26 Failed Run: 
+**Note on November 26 & December 3 Failed Run: 
 EIA's API went down on this day and the script is designed to keep trying, waiting of 1, 2, 4, 8, & 16 seconds in between (total of 5 attempts).
-Luckily the code has a 2 day buffer (OVERLAP_DAYS = 2) so the next run pulled the missing data with it.
+Luckily the code has accounted for these sorts of things and so it has a 2 day buffer (OVERLAP_DAYS = 2) so the next run pulled the missing data with it.
 
