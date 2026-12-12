@@ -12,3 +12,4 @@ The main question being answered here: When grid operators (Southern Company) re
 EIA's API went down on this day and the script is designed to keep trying, waiting of 1, 2, 4, 8, & 16 seconds in between (total of 5 attempts).
 Luckily the code has accounted for these sorts of things and so it has a 2 day buffer (OVERLAP_DAYS = 2) so the next run pulled the missing data with it.
 
+The Actions workflow has 53 daily runs (from Oct 20th - Dec 12th), I disabled the workflow as a stopping point in the project as BigQuery free trail comes to an end :( 
